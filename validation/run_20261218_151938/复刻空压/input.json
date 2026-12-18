@@ -1,0 +1,36 @@
+{
+  "path": "G:\\codex\\HaichangWave\\data\\复刻空压.xlsx",
+  "bytes": 38355525,
+  "sha256": "1b2ff14a92c2b3387bfa67cbe64ece050ff904372cae2cb18520bba639c76caa",
+  "rows": 913685,
+  "columns": [
+    "Timestamp",
+    "压接轴.fSetPosition",
+    "压接轴.fSetVelocity",
+    "压接轴.fActPosition",
+    "压接轴.fActVelocity",
+    "压接轴.fActTorque",
+    "压接力",
+    "di压接全闭环编码器数据",
+    "PLC_PRG.次数记录",
+    "di压接机跟随误差",
+    "f压接力实际值",
+    "f压接全闭环实际位置",
+    "x启动压接信号",
+    "EM0.astPtpR[0].xStsAbsDoneHold"
+  ],
+  "mapping": {
+    "time": "Timestamp",
+    "x": "压接轴.fActPosition",
+    "v": "压接轴.fActVelocity",
+    "torque": "压接轴.fActTorque",
+    "x_set": "压接轴.fSetPosition",
+    "v_set": "压接轴.fSetVelocity",
+    "cfm": "f压接力实际值",
+    "encoder": "di压接全闭环编码器数据",
+    "trigger": "EM0.astPtpR[0].xStsAbsDoneHold",
+    "following": "di压接机跟随误差"
+  },
+  "units": "Timestamp 日期 → ms，PLC mm，速度/转矩/其他原始值",
+  "encoding": "xlsx"
+}

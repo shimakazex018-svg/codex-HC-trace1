@@ -1,0 +1,11 @@
+PASS 原始时间域
+PASS 波形叠加
+PASS 统计包络
+PASS 偏差热力图
+PASS 标准差
+PASS 速度–转矩散点
+PASS 三维关系
+PASS 相关系数
+PASS all charts sample count 1
+PASS all charts sample count 50
+NOTE: Linux virtual-display test lacked some CJK glyphs; Windows font rendering not tested.

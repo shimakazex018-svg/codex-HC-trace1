@@ -1,0 +1,27 @@
+linear and outside actual [nan  2.  5.  8. nan] expected [nan, 2, 5, 8, nan]
+gap actual [nan] expected [nan]
+NaN actual [nan nan] expected [nan, nan]
+N actual [3 2] expected [3, 2]
+mean actual [3.  1.5] expected [3, 1.5]
+sample std actual [2.         0.70710678] expected [2, 0.7071067811865476]
+q actual [1.2 3.  4.8] expected [1.2, 3, 4.8]
+paired actual [-1. nan] expected [-1, nan]
+singleton actual [nan nan] expected [nan, nan]
+constant actual [nan nan] expected [nan, nan]
+expected rejection, actual 位置回退 0.5 超限 0.01；请看原始时间域
+500us, scale actual [np.float64(0.5), np.int64(2), np.float64(0.5)] expected [0.5, 2, 0.5]
+1ms actual 1 expected 1
+expected rejection, actual 采样周期必须为正数
+expected rejection, actual 时间戳缺失/回退，请核对或显式选行号×周期模式
+edges actual [5, 5, 5] expected [5, 5, 5]
+N actual 1 expected 1
+N actual 2 expected 2
+reference grid unchanged actual True expected True
+reference only mean actual 0.0 expected 0
+limited stroke actual nan expected nan
+view and project actual 0.0 expected 0
+N actual 10 expected 10
+N actual 50 expected 50
+N actual 100 expected 100
+N actual 1000 expected 1000
+PASS

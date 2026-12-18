@@ -1,0 +1,12 @@
+test_counts (__main__.TestCore.test_counts) ... ok
+test_cycles (__main__.TestCore.test_cycles) ... ok
+test_interpolation (__main__.TestCore.test_interpolation) ... ok
+test_io (__main__.TestCore.test_io) ... ok
+test_ref_range (__main__.TestCore.test_ref_range) ... ok
+test_return_and_reversal (__main__.TestCore.test_return_and_reversal) ... ok
+test_stats (__main__.TestCore.test_stats) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.049s
+
+OK

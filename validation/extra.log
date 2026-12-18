@@ -1,0 +1,22 @@
+manual phases actual [901, 371, 181, 351] expected [901, 371, 181, 351]
+M manual actual 4001 expected 4001
+no extrapolation actual [nan nan] expected [nan, nan]
+union tail N all actual 1 expected 1
+union tail reference actual 0 expected 0
+missing at center actual True expected True
+time hole actual True expected True
+micro retreat keeps earliest actual 0    0
+1    1
+4    4
+Name: t, dtype: int64 expected [0, 1, 4]
+paired validity actual [3] expected [3]
+data\1215-10次-2.0-60s-15s-带料更新.csv constant runs [(590496, 590855), (591163, 593285), (594022, 594445), (636047, 637766), (785398, 787204), (787767, 791311), (791979, 792483), (809556, 812602), (819437, 819476), (967019, 967511), (968294, 969747), (1001552, 1001728)]
+down valid actual [9, np.int64(31221), np.int64(31221)] expected [9, 31221, 31221]
+return valid actual [9, np.int64(31221), np.int64(31221)] expected [9, 31221, 31221]
+data\1215-10次-2.0-60s-带料更新.csv constant runs []
+down valid actual [10, np.int64(34690), np.int64(34690)] expected [10, 34690, 34690]
+return valid actual [10, np.int64(34690), np.int64(34690)] expected [10, 34690, 34690]
+data\1215-10次-2.0-60s-空压.csv constant runs []
+down valid actual [10, np.int64(34690), np.int64(34690)] expected [10, 34690, 34690]
+return valid actual [10, np.int64(34690), np.int64(34690)] expected [10, 34690, 34690]
+PASS
