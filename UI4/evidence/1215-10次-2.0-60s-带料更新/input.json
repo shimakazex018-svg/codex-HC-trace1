@@ -1,0 +1,30 @@
+{
+  "path": "G:\\codex\\HaichangWave\\UI4\\data\\1215-10次-2.0-60s-带料更新.csv",
+  "bytes": 89504010,
+  "sha256": "9c23dd763288891cf807003d1f70fe42ae4605080811e590521bfd013e5793d6",
+  "rows": 988693,
+  "columns": [
+    "Timestamp",
+    "压接轴.fSetPosition",
+    "压接轴.fSetVelocity",
+    "压接轴.fActPosition",
+    "压接轴.fActVelocity",
+    "压接轴.fActTorque",
+    "di压接全闭环编码器数据",
+    "f压接力实际值",
+    "EM0.astPtpR[0].xStsAbsDoneHold"
+  ],
+  "mapping": {
+    "time": "Timestamp",
+    "x": "压接轴.fActPosition",
+    "v": "压接轴.fActVelocity",
+    "torque": "压接轴.fActTorque",
+    "x_set": "压接轴.fSetPosition",
+    "v_set": "压接轴.fSetVelocity",
+    "cfm": "f压接力实际值",
+    "encoder": "di压接全闭环编码器数据",
+    "trigger": "EM0.astPtpR[0].xStsAbsDoneHold"
+  },
+  "units": "Timestamp 日期 → ms，PLC mm，速度/转矩/其他原始值",
+  "encoding": "GB18030"
+}

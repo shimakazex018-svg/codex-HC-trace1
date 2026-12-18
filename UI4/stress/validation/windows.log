@@ -1,0 +1,8 @@
+Fri Dec 18 22:15:13 2026 G:\codex\HaichangWave\UI4\release\HaichangWave\HaichangWave.exe Windows-11-10.0.26300-SP0 AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD 32 34024747008
+synthetic N M compute_s render_s process_peak_bytes 1 750 0.02069229999324307 0.42513300001155585 132288512
+synthetic N M compute_s render_s process_peak_bytes 2 750 0.021309000003384426 0.10791989997960627 132288512
+synthetic N M compute_s render_s process_peak_bytes 10 750 0.034114800015231594 0.11546459997771308 133439488
+synthetic N M compute_s render_s process_peak_bytes 50 750 0.09651149998535402 0.1379488999955356 143089664
+synthetic N M compute_s render_s process_peak_bytes 100 750 0.18405809998512268 0.16130949999205768 161103872
+synthetic N M compute_s render_s process_peak_bytes 1000 750 1.648172200017143 0.4370030999998562 363319296
+PASS

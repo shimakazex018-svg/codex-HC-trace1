@@ -1,0 +1,12 @@
+core.py SHA256 7e0640e2d0510c1a7317ec938634634478660ca30c32996fbc92cb4091b9fd34
+1215-10次-2.0-60s-15s-带料更新 down (9, 3469) exact 53
+1215-10次-2.0-60s-15s-带料更新 return (9, 3469) exact 53
+1215-10次-2.0-60s-带料更新 down (10, 3469) exact 48
+1215-10次-2.0-60s-带料更新 return (10, 3469) exact 48
+1215-10次-2.0-60s-空压 down (10, 3469) exact 53
+1215-10次-2.0-60s-空压 return (10, 3469) exact 53
+复刻空压 down (10, 3469) exact 53
+复刻空压 return (10, 3469) exact 53
+空压转存 down (10, 3469) exact 53
+空压转存 return (10, 3469) exact 53
+PASS 689 exact pairs

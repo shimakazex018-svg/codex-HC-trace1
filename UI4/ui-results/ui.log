@@ -1,0 +1,134 @@
+G:\codex\HaichangWave\UI4\release\HaichangWave\HaichangWave.exe Windows-11-10.0.26300-SP0
+legacy ..\validation\run_20261218_151938\1215-10次-2.0-60s-空压\session.hcwave down torque
+TButton  追加一个或多个波形文件。相同布局可批量导入，不同列布局请分批映射。
+TButton  读取所选目录当前层的波形文件，不递归子目录。
+TButton  将采样数据、分析参数、分组和日志保存为 .hcwave 项目。
+TButton  用保存的项目替换当前会话。未保存的修改请先保存。
+TButton  导出当前图像和日志。有位置域结果时还导出矩阵、统计和样本清单。
+TButton  查看源行、触发锚点、分相边界、导入质量和位置回退处理。
+TButton  按当前工况、阶段及分析参数重新计算并刷新图表。
+TCombobox condition 仅分析选定工况。空压、带料、15s 保压与普通组分别统计。
+TButton  按选择顺序逐个核对四个相对时间。确认后吸附最近原始采样点，不改原始数据。
+Treeview tree 选择周期可高亮，按 Ctrl 多选。更改组别后自动重算。
+TButton  参与均值、标准差、包络等统计。参考组不代表已通过质量检测。
+TButton  参与波形对比，不计入参考统计。
+TButton  保留样本数据，不参与当前分析或绘图。
+TCombobox phase 下压和回程可用位置域。保压和完整周期使用原始时间域。切换后重新计算。
+TCombobox direction 选择下压时 PLC 位置的变化方向。1 表示增加，-1 表示减小。
+TCombobox mode 选择分析范围。共同范围取交集，完整范围取并集，手动范围需填写起止位置。
+TEntry start 手动分析范围的起始 PLC 位置，单位 mm，影响网格与统计。
+TEntry end 手动分析范围的结束 PLC 位置，单位 mm，影响网格与统计。
+TEntry step 将不同周期转换到统一位置网格，单位 mm。步长越小点数越多，不提高原始测量精度。
+TEntry reversal 允许的最大反向位移，单位 mm。重复或微退时保留首次到达点，超限则排除该位置分支。
+TEntry peak 按峰值自动分相时的近峰区间宽度，单位 mm。已有明确边界时使用已有边界。
+TEntry gap 相邻位置跨度超过此值时不插值，单位 mm。0 表示不限制位置跨度。
+TEntry view_start 仅调整横坐标显示起点，不影响统计。位置域用 mm，时间域用 ms，散点图除外。
+TEntry view_end 仅调整横坐标显示终点，不影响统计。位置域用 mm，时间域用 ms，散点图除外。
+TEntry cursor 以最接近输入位置的网格点绘制散点，单位 mm。也可点击位置图更新。
+TCombobox channel 选择显示量。散点、三维与相关图固定使用实际速度和扭矩。
+TEntry limit 均匀抽取三维轨迹，另保留选中样本。0 显示全部，不改变计算样本数。
+TCombobox band 参考均值上下若干倍样本标准差，或第 5 至第 95 百分位区间。
+TButton  应用显示参数。分析配置改变时也会重新计算。
+TRadiobutton  按相对时间 ms 查看当前阶段的原始采样。
+TRadiobutton  在同一 PLC 位置网格比较各周期，红色为当前选中样本。
+TRadiobutton  显示参考均值、选定统计区间和参考有效样本数。
+TRadiobutton  每行一个周期，颜色为该位置相对参考均值的偏差。
+TRadiobutton  显示每个位置的参考样本标准差。有效样本不足两个时留空。
+TRadiobutton  查看游标位置各周期的实际速度和扭矩。点击散点可选中对应样本。
+TRadiobutton  查看 PLC 位置、实际速度与扭矩组成的三维轨迹。
+TRadiobutton  逐位置计算参考样本实际速度与扭矩的 Pearson 线性相关系数。配对不足三组或零方差时不可用。
+TRadiobutton  显示各周期位置插值结果，不减参考均值。
+Button Home 恢复图表初始视图。
+Button Back 返回上一个视图。
+Button Forward 前进到下一视图。
+Checkbutton Pan 拖动平移，右键拖动缩放。再次点击退出。
+Checkbutton Zoom 拖框放大，右键拖框缩小。再次点击退出。
+Button Subplots 打开子图间距和边距设置。
+Button Save 将当前图形另存为图像文件。
+controls/options 45 24
+Entry  输入列名所在的行号，第一行为 1。
+Button  确认当前输入。
+Button  取消当前输入。
+controls/options 3 0
+Entry  填写工作表名称或从 0 开始的序号。CSV 忽略此项。
+Button  确认当前输入。
+Button  取消当前输入。
+controls/options 3 0
+Entry  指定 CSV 编码，例如 gb18030。留空自动尝试。
+Button  确认当前输入。
+Button  取消当前输入。
+controls/options 3 0
+Entry  填写分隔符，制表符填 tab。留空自动检测。
+Button  确认当前输入。
+Button  取消当前输入。
+controls/options 3 0
+TCombobox map:时间戳 选择对应的原始列：时间戳
+TCombobox map:实际位置 选择对应的原始列：实际位置
+TCombobox map:实际速度 选择对应的原始列：实际速度
+TCombobox map:实际扭矩 选择对应的原始列：实际扭矩
+TCombobox map:设定位置 选择对应的原始列：设定位置
+TCombobox map:设定速度 选择对应的原始列：设定速度
+TCombobox map:CFM压力反馈 选择对应的原始列：CFM压力反馈
+TCombobox map:全闭环编码器 选择对应的原始列：全闭环编码器
+TCombobox map:触发（ABSDONEHOLD） 选择对应的原始列：触发（ABSDONEHOLD）
+TCombobox map:周期编号 选择对应的原始列：周期编号
+TCombobox map:跟随误差 选择对应的原始列：跟随误差
+TEntry dt 按行号生成名义时间轴时必须填写正采样周期，单位 ms。
+TCombobox time_mode 指定原时间列的格式和单位，或选择行号生成名义时间。
+TEntry torque_scale 实际扭矩乘以该倍率。未确认标定请保留 1。
+TEntry velocity_scale 实际与设定速度乘以该倍率。
+TEntry torque_unit 设置扭矩显示单位，不执行换算。
+TEntry velocity_unit 设置速度显示单位，不执行换算。
+TCombobox split 按采集信号选择切分方式。1215 要求下压、回程到位交替。
+TEntry pre 触发上升沿前保留的时间，单位 ms，仅 trigger 模式使用。
+TEntry post 触发上升沿后保留的时间，单位 ms，仅 trigger 模式使用。
+TCombobox group 为导入的周期设置组别。不完整的 1215 周期默认排除。
+TButton  按当前映射导入并分析。同批文件共用映射，倍率和单位请保持一致。
+controls/options 22 177
+list motion (<tkinter.ttk.Combobox object .!panedwindow.!frame2.!labelframe.!frame.!combobox>, 0) 3058075798080move %y
+popup row phase 沿下压方向运动，可按实际位置对齐。
+list motion (<tkinter.ttk.Combobox object .!panedwindow.!frame2.!labelframe2.!frame4.!combobox>, 0) 3058075803776move %y
+popup row channel 读取映射的跟随误差原始通道。
+phase down 下压阶段 波形叠加
+phase return 回程阶段 波形叠加
+phase hold 保压阶段 原始时间域
+phase full 完整周期 原始时间域
+mean exact following 跟随误差
+mean exact torque 实际扭矩
+mean exact v 实际速度
+mean exact x 实际位置
+mean exact x_set 设定位置
+mean exact v_set 设定速度
+mean exact x_err 位置误差
+mean exact v_err 速度误差
+mean exact cfm CFM压力反馈
+mean exact encoder 全闭环编码器
+project restore PASS
+hover seconds 2.01500000001397
+hide test <ButtonPress-1> (<tkinter.ttk.Entry object .!panedwindow.!frame2.!labelframe.!frame6.!entry>, None)
+hide test <FocusOut> (<tkinter.ttk.Entry object .!panedwindow.!frame2.!labelframe.!frame6.!entry>, None)
+group 待测 10
+group 排除 9
+group 参考 10
+TEntry  起点相对于当前锚点的毫秒数，确认时吸附最近原始采样点。
+TEntry  下压结束相对于当前锚点的毫秒数，确认时吸附最近原始采样点。
+TEntry  回程开始相对于当前锚点的毫秒数，确认时吸附最近原始采样点。
+TEntry  终点相对于当前锚点的毫秒数，确认时吸附最近原始采样点。
+TButton  校验并吸附边界。全部通过才应用到当前周期。
+TButton  放弃本窗口修改并关闭。
+controls/options 6 0
+['', '0', '20', '100'] 起点：不能为空。
+['-100.5', 'bad', '20', '100'] 下压结束：请输入有限数字，不接受 NaN 或无穷大。
+['-100.5', '0', 'NaN', '100'] 回程开始：请输入有限数字，不接受 NaN 或无穷大。
+['-100.5', '0', '20', '-inf'] 终点：请输入有限数字，不接受 NaN 或无穷大。
+['1e999', '0', '20', '100'] 起点：请输入有限数字，不接受 NaN 或无穷大。
+['-100.5', '0', '-1', '100'] 回程开始：必须大于下压结束。
+['-100.5', '0', '0', '100'] 回程开始：必须大于下压结束。
+['-100.5', '0', '20', '999999'] 终点：有效范围为 -30001.0 至 30024.0 ms。
+['-999999', '0', '20', '100'] 起点：有效范围为 -30001.0 至 30024.0 ms。
+['-100.5', '0', '.01', '100'] 回程开始：吸附后与下压结束重合或倒序，请拉开间隔。
+cancel unchanged
+close unchanged
+confirmed 1215-10次-2.0-60s-空压#001 (10, 30001, 30024, 60025)
+confirmed 1215-10次-2.0-60s-空压#002 (11, 30002, 30025, 60026)
+PASS

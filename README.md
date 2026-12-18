@@ -1,3 +1,11 @@
+# 最新版本 · V1.0 四项界面修改
+
+[新版源码和使用说明](UI4/) · [Windows 下载](UI4/HaichangWave_UI4_Windows.zip) · [专项截图](UI4/专项验收.md) · [完整回归](UI4/回归报告.md) · [数值对比](UI4/计算对比.md)
+
+根目录以下内容保留作修改前基线，复验新版请进入 UI4。
+
+---
+
 # 海昌 160 压接机波形分析与核验证据
 
 [自验报告](ACCEPTANCE_REPORT.md) · [使用与复现](使用说明.md) · [最终回放](validation/run_20261218_151938) · [独立复核脚本](tests/independent.py)
